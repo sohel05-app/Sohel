@@ -1,0 +1,7 @@
+{
+  "name": "AspectAI by Sohel- Responsive Image Master",
+  "description": "Professional AI-powered image outpainting and responsive reframing tool. Automatically extends backgrounds and centers subjects for any aspect ratio without distortion.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
